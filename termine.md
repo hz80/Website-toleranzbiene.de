@@ -6,10 +6,13 @@ sidebar:
   nav: docs
 ---
 
-## Termine 2027
+# Termine 2027
 
-# Einstieg in die instrumentelle Besamung - Zweitägiger Praxiskurs · 19. und 20. Juni 2027
+## Einstieg in die instrumentelle Besamung - Zweitägiger Praxiskurs · 19. und 20. Juni 2027
+[hier anmelden](/kurs-2027-instrumentelle-besamung/)
 
+
+# Termine 2026
 
 ## Königinnen Zuchtkurs 2026
 
@@ -25,7 +28,6 @@ Anmeldeschluss: 13.05.2026​
 - Imkertage RLP - 26.-27. September - Neustadt
 - Besamungsaktion
 - Belegstellen
-- Varroa Auszähl-Aktionen
 
 [![Zuchtaktivtät 2024](https://imkerverein-dahnertal.de/wp-content/uploads/2025/01/20240727_Zellen_Verschulen.jpg)](https://imkerverein-dahnertal.de/wp-content/uploads/2025/01/20240727_Zellen_Verschulen.jpg)
 
