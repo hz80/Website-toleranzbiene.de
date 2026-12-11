@@ -17,6 +17,10 @@ Hier berichten wir über:
 * Forschung & Praxis
 * Vereinsleben
 
+## Einstieg in die instrumentelle Besamung
+**Zweitägiger Praxiskurs · 19. und 20. Juni 2027**
+...
+
 ## 🐝 Honig-Bienen-Land-Festival
 
 **Wir sind dabei!**
