@@ -71,8 +71,8 @@ Varroatolerante Biene Rheinland-Pfalz e.V.
 
 Für die praktischen Übungen benötigen Sie Ihre eigene Ausrüstung:
 
-- Eigenes Besamungsgerät inklusive Beleuchtung und Gasanlage
-- Fünf Königinnen im Begattungskästchen
+- Eigenes Besamungsgerät inklusive Beleuchtung und CO2 Narkoseeinrichtung
+- Fünf Königinnen im Begattungskästchen (8-10 Tage alt)
 
 Bitte bringen Sie die benötigte Ausrüstung vollständig zum Kurs mit.
 
@@ -88,6 +88,7 @@ Gäste
 
 **Verpflegung:** Die Verpflegung organisieren die Teilnehmenden an beiden Kurstagen selbst. In der näheren Umgebung des Veranstaltungsortes gibt es entsprechende Möglichkeiten.
 
+**Anreise:** Wir empfehlen die Anreise am Vortag.
 ---
 
 ## Anmeldung
