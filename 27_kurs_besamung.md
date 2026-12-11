@@ -86,12 +86,14 @@ Mitglieder des Vereins Varroatolerante Biene Rheinland-Pfalz e.V.
 ### 270 €
 Gäste
 
-**Verpflegung:** Die Verpflegung organisieren die Teilnehmenden an beiden Kurstagen selbst. In der näheren Umgebung des Veranstaltungsortes gibt es entsprechende Möglichkeiten.
-**Anreise:** Wir empfehlen die Anreise am Vortag.
----
+
+## Verpflegung
+Die Verpflegung organisieren die Teilnehmenden an beiden Kurstagen selbst. In der näheren Umgebung des Veranstaltungsortes gibt es entsprechende Möglichkeiten.
+
+## Anreise
+Wir empfehlen die Anreise am Vortag.
 
 ## Anmeldung
-
 Sie möchten am Praxiskurs teilnehmen?
 
 Dann freuen wir uns über Ihre Anmeldung per E-Mail.
