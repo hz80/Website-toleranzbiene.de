@@ -87,7 +87,6 @@ Mitglieder des Vereins Varroatolerante Biene Rheinland-Pfalz e.V.
 Gäste
 
 **Verpflegung:** Die Verpflegung organisieren die Teilnehmenden an beiden Kurstagen selbst. In der näheren Umgebung des Veranstaltungsortes gibt es entsprechende Möglichkeiten.
-
 **Anreise:** Wir empfehlen die Anreise am Vortag.
 ---
 
