@@ -6,9 +6,8 @@ sidebar:
   nav: docs
 ---
 
-# Einstieg in die instrumentelle Besamung
-
 ### Zweitägiger Praxiskurs · 19. und 20. Juni 2027
+### Neustadt an der Weinstraße - es sind noch Plätze frei!
 
 Wer in der Bienenzucht gezielt arbeiten und die Anpaarung seiner Königinnen selbst steuern möchte, kann mit der instrumentellen Besamung neue Möglichkeiten erschließen.
 
@@ -22,7 +21,7 @@ Im Mittelpunkt stehen die praktische Arbeit, die richtige Handhabung der Geräte
 
 Der Kurs erstreckt sich über zwei Tage. Beide Kurstage bauen aufeinander auf und vermitteln die einzelnen Arbeitsschritte der instrumentellen Besamung.
 
-Samstag, 19. Juni 2027
+### Samstag, 19. Juni 2027
 
 ### Tag 1 – Die Drohnen
 
@@ -33,7 +32,7 @@ Am ersten Kurstag beschäftigen wir uns mit den Drohnen als Grundlage der instru
 - Gewinnung des Drohnenspermas
 - Aufnahme und Handhabung des Spermas
 
-<strong>Sonntag, 20. Juni 2027</strong>
+### Sonntag, 20. Juni 2027
 
 ### Tag 2 – Die Königin
 
