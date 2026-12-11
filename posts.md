@@ -19,7 +19,7 @@ Hier berichten wir über:
 
 ## Einstieg in die instrumentelle Besamung
 **Zweitägiger Praxiskurs · 19. und 20. Juni 2027**
-...
+[hier anmelden](/kurs-2027-instrumentelle-besamung/)
 
 ## 🐝 Honig-Bienen-Land-Festival
 
