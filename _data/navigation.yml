@@ -11,6 +11,8 @@ main:
 docs:
   - title: "Mehr..."
     children:
+      - title: "Kurs 27"
+        url: /kurs-2027-instrumentelle-besamung/
       - title: "Termine"
         url: /termine/
       - title: "Ansprechpartner"
