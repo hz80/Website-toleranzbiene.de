@@ -13,8 +13,7 @@ tags:
   - Zuchtarbeit
 header:
   image: /assets/images/kuenstliche-besamung-bienen.jpg
-  caption: "Instrumentelle Besamung einer Bienenkönigin"
-excerpt: "Zweitägiger Praxiskurs am 19. und 20. Juni 2027 in Neustadt an der Weinstraße."
+  
 ---
 
 <div class="course-intro">
