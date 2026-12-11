@@ -1,22 +1,10 @@
 ---
-layout: single
 title: "Einstieg in die instrumentelle Besamung"
 permalink: /kurs-2027-instrumentelle-besamung/
-date: 2026-12-10
-categories:
-  - Veranstaltungen
-  - Kurse
-tags:
-  - Instrumentelle Besamung
-  - Königinnenzucht
-  - Bienenzucht
-  - Zuchtarbeit
-header:
-  image: /assets/images/kuenstliche-besamung-bienen.jpg
-  
+layout: single
+sidebar:
+  nav: docs
 ---
-
-<div class="course-intro">
 
 # Einstieg in die instrumentelle Besamung
 
@@ -28,16 +16,13 @@ In diesem zweitägigen Praxiskurs lernen Sie die Grundlagen der instrumentellen 
 
 Im Mittelpunkt stehen die praktische Arbeit, die richtige Handhabung der Geräte und der Erfahrungsaustausch.
 
-</div>
-
 ---
 
 ## Das Kursprogramm
 
 Der Kurs erstreckt sich über zwei Tage. Beide Kurstage bauen aufeinander auf und vermitteln die einzelnen Arbeitsschritte der instrumentellen Besamung.
 
-<div class="notice--info">
-<strong>Samstag, 19. Juni 2027</strong>
+Samstag, 19. Juni 2027
 
 ### Tag 1 – Die Drohnen
 
@@ -47,9 +32,7 @@ Am ersten Kurstag beschäftigen wir uns mit den Drohnen als Grundlage der instru
 - Aufbau des Besamungsgerätes
 - Gewinnung des Drohnenspermas
 - Aufnahme und Handhabung des Spermas
-</div>
 
-<div class="notice--info">
 <strong>Sonntag, 20. Juni 2027</strong>
 
 ### Tag 2 – Die Königin
@@ -60,7 +43,6 @@ Der zweite Kurstag steht ganz im Zeichen der Königinnen und der praktischen Dur
 - Vorbereitung der Königinnen
 - Ablauf der instrumentellen Besamung
 - Praktische Besamung der mitgebrachten Königinnen
-</div>
 
 ---
 
@@ -99,15 +81,11 @@ Bitte bringen Sie die benötigte Ausrüstung vollständig zum Kurs mit.
 
 ## Teilnahmegebühr
 
-<div class="notice--success">
-
 ### 220 € 
 Mitglieder des Vereins Varroatolerante Biene Rheinland-Pfalz e.V.
 
 ### 270 €
 Gäste
-
-</div>
 
 **Verpflegung:** Die Verpflegung organisieren die Teilnehmenden an beiden Kurstagen selbst. In der näheren Umgebung des Veranstaltungsortes gibt es entsprechende Möglichkeiten.
 
@@ -121,7 +99,6 @@ Dann freuen wir uns über Ihre Anmeldung per E-Mail.
 
 Bitte geben Sie dabei Ihren Namen, Ihre Anschrift und Ihre Kontaktdaten an.
 
-<div class="notice--primary">
 
 ### Jetzt zum Praxiskurs anmelden
 
@@ -129,7 +106,5 @@ Bitte geben Sie dabei Ihren Namen, Ihre Anschrift und Ihre Kontaktdaten an.
 
 **19. und 20. Juni 2027**  
 DLR Rheinpfalz · Neustadt an der Weinstraße
-
-</div>
 
 Wir freuen uns auf zwei interessante Kurstage und den gemeinsamen Austausch rund um die instrumentelle Besamung und die gezielte züchterische Arbeit.
