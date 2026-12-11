@@ -12,6 +12,8 @@ header:
   actions:
     - label: "Mitglied werden"
       url: /join/
+    - label: "Kurse 2027"
+      url: /kurs-2027-instrumentelle-besamung/
 
 feature_row:
   - image_path: /assets/images/logo.png
